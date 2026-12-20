@@ -9,6 +9,7 @@ Pesquisa e copys para criativos de anúncio de produto digital. Três documentos
 | `03_criativos-palmwise-en_v15.md` | Os 10 roteiros em inglês do Palmwise em matriz (3 ganchos × 10 = 30 vídeos, PW-EN-01A a 10C), com 5 pontes do app e 5 fechos em rodízio. Aprovado em 26/11. |
 | `04_badpaths-happypaths-copy.md` | Os 21 caminhos ruins (cada reprovação do Eduardo, com a regra que nasceu dela) e o caminho bom: processo, molde aprovado e regras de linguagem. |
 | `05_comparativo-v14-x-espanhol.md` | Comparativo independente da v14 com os criativos em espanhol que já venderam; deu origem à v15. |
+| `06_criativos-ugc-ciatica-fr.md` | Diretrizes de montagem dos 5 criativos UGC da oferta de ciática FR (60 a 70 anos): estrutura, copy, prompts do Google Vids, moldura do mecanismo, legenda e montagem. Scripts em `ferramentas/criativos_ugc/`. |
 
 ## Como foi feito
 
